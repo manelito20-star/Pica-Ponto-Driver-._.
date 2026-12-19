@@ -8,6 +8,15 @@ O **Pica Ponto Driver** é uma aplicação Android desenvolvida nativamente em *
 
 ---
 
+## 🆕 Novidades — atualização de 19/12/2026
+
+Nova versão do APK (`PicaPontoDriver.TVDE.apk`, v1.0) já disponível para download.
+
+* **👀 Vigia de turno:** avisa com um pop-up amarelo (sem voz; tocar no aviso não abre a app) quando deve retomar, pausar ou terminar o turno. Só avisa com a condição mantida por mais de 1 minuto: Uber/Bolt visível + movimento = retomar; nenhuma das duas visível + parado = pausa; Wi-Fi de casa + nenhuma aberta + parado = terminar. Funciona em ecrã dividido e com o telemóvel fechado no ecrã frontal.
+* **🔘 Botão redondo dinâmico:** mostra o estado do turno com cores e texto — **Condução** a verde, **pausa**/**refeição** a amarelo e **terminado** a vermelho durante 1 minuto, depois volta ao azul.
+
+---
+
 ## ✨ Principais Funcionalidades
 
 ### ⏱️ Gestão de Turnos e Atividades
